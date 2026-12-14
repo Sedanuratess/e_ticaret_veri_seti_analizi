@@ -24,5 +24,4 @@ Ham haldeki e-ticaret veri setini analize uygun, temiz ve tutarlı bir hale geti
 ## 🛠️ Kullanılan Teknolojiler ve Kütüphaneler
 * **Dil:** Python
 * **Ortam:** Jupyter Notebook
-* **Kütüphaneler:** Pandas, NumPy, Matplotlib / Seaborn *(kullandığın görselleştirme kütüphanelerine göre güncelleyebilirsin)*
-
+* **Kütüphaneler:** Pandas, NumPy, Matplotlib / Seaborn 
